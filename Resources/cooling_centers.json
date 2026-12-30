@@ -1,0 +1,100 @@
+[
+  {
+    "name": "Camden Community Center",
+    "address": "3369 Union Ave, San Jose, CA 95124",
+    "type": "cooling_center",
+    "latitude": 37.263634,
+    "longitude": -121.93338
+  },
+  {
+    "name": "Roosevelt Community Center",
+    "address": "901 E Santa Clara St, San Jose, CA 95116",
+    "type": "cooling_center",
+    "latitude": 37.345473,
+    "longitude": -121.871858
+  },
+  {
+    "name": "Emma Prusch Farm Park",
+    "address": "647 S King Rd, San Jose, CA 95116",
+    "type": "cooling_center",
+    "latitude": 37.339996,
+    "longitude": -121.845524
+  },
+  {
+    "name": "Mayfair Community Center",
+    "address": "2039 Kammerer Ave, San Jose, CA 95116",
+    "type": "community_center",
+    "latitude": 37.351514,
+    "longitude": -121.843816
+  },
+  {
+    "name": "Seven Trees Community Center",
+    "address": "3590 Cas Dr, San Jose, CA 95111",
+    "type": "community_center",
+    "latitude": 37.284856,
+    "longitude": -121.833699
+  },
+  {
+    "name": "Bascom Community Center",
+    "address": "1000 S Bascom Ave, San Jose, CA 95128",
+    "type": "community_center",
+    "latitude": 37.3075,
+    "longitude": -121.931167
+  },
+  {
+    "name": "Southside Community Center",
+    "address": "5585 Cottle Rd, San Jose, CA 95123",
+    "type": "community_center",
+    "latitude": 37.252271,
+    "longitude": -121.804703
+  },
+  {
+    "name": "Almaden Community Center",
+    "address": "6445 Camden Ave, San Jose, CA 95120",
+    "type": "community_center",
+    "latitude": 37.221698,
+    "longitude": -121.869309
+  },
+  {
+    "name": "Dr. Martin Luther King, Jr. Library",
+    "address": "150 E San Fernando St, San Jose, CA 95112",
+    "type": "library",
+    "latitude": 37.335483,
+    "longitude": -121.884999
+  },
+  {
+    "name": "Joyce Ellington Branch Library",
+    "address": "491 E Empire St, San Jose, CA 95112",
+    "type": "library",
+    "latitude": 37.349841,
+    "longitude": -121.886946
+  },
+  {
+    "name": "Edenvale Branch Library",
+    "address": "101 Branham Ln E, San Jose, CA 95111",
+    "type": "library",
+    "latitude": 37.267635,
+    "longitude": -121.82125
+  },
+  {
+    "name": "Dr. Roberto Cruz Alum Rock Branch Library",
+    "address": "3090 Alum Rock Ave, San Jose, CA 95127",
+    "type": "library",
+    "latitude": 37.365214,
+    "longitude": -121.827986
+  },
+  {
+    "name": "Tully Community Branch Library",
+    "address": "880 Tully Rd, San Jose, CA 95111",
+    "type": "library",
+    "latitude": 37.311417,
+    "longitude": -121.840916
+  },
+  {
+    "name": "Berryessa Branch Library",
+    "address": "3355 Noble Ave, San Jose, CA 95132",
+    "type": "library",
+    "latitude": 37.393948,
+    "longitude": -121.840794
+  }
+]
